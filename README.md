@@ -68,7 +68,7 @@ If an execution failure occurs, try utilizing the full python path to ensure uti
 The GUI will popup, providing the user with an input file to utilize for building the event frames, an output file for generating the event frames, a kickoff button for generating the event frames, and a log section for auditing the generation.  
 <img src=resources/Initial_screen.png/>
 
-Once the input file and output file has been selected, simply click the ✅***$${\color{green} Generate All Event Frames}$$*** button and the log will detail every search and event generation.
+Once the input file and output file has been selected, simply click the ***Generate All Event Frames*** button and the log will detail every search and event generation.
 
 ---
 
@@ -96,7 +96,7 @@ After creation of the event frames, a table with each batch's buffer calibration
 
 The Core purpose of this script is to support analysis of automated pH data to help identify failure modes and improvements to the automated system. With that in mind, this script was built to circumvent the internal building within OSI PI Historian of this functionality due to time contraints (the lead time for propietary design was 1-2 months and scripting was developed within 1-3 days). The script is expecting a very specific configuration of the raw data that is gathered via an excel compressed data pull from OSI PI Historian. Reference the below document for an example of the expected structure:
 
-[Raw Data Example Structure](resources/Raw Data Example Structure.xlsx)
+[Raw Data Example Structure](resources/Raw_Data_Example_Structure.xlsx)
 
 ## 🤝 Contributions
 
